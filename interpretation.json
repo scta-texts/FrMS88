@@ -1,12 +1,15 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
     "generated_at": "2026-10-03T00:00:00Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "3b67d269e23636c87fcbb10d789a341123ba5bb3",
     "generation_method": "hierarchical",
-    "scope": "Ancestors of the items in Liber 1, Prologus (FrMS88-d1e68) and Liber 1, Distinctio 37 (FrMS88-d1e4237), up through Liber 1 (FrMS88-d1x63X) and the whole work (FrMS88). The EDF wrapper div 'body' is treated as the whole work and keyed by the commentaryid. Extended 2026-10-09 with Liber 3, Distinctiones 23-32 (FrMS88-d1e8112), Liber 3 (FrMS88-d1x707), and regeneration of the whole-work entry (FrMS88)."
+    "scope": "Ancestors of the items in Liber 1, Prologus (FrMS88-d1e68) and Liber 1, Distinctio 37 (FrMS88-d1e4237), up through Liber 1 (FrMS88-d1x63X) and the whole work (FrMS88). The EDF wrapper div 'body' is treated as the whole work and keyed by the commentaryid. Extended 2026-10-09 with Liber 3, Distinctiones 23-32 (FrMS88-d1e8112), Liber 3 (FrMS88-d1x707), and regeneration of the whole-work entry (FrMS88).",
+    "source_structure": "/scta-projectfiles/FrMS88.xml",
+    "structure_commit": "5e0ac82d7a2076c3c4b9ec37463ec4ccbecd32a3"
   },
   "FrMS88-d1e68": {
     "summary": "Meyronnes' prologue to Book 1 is a sustained treatise in twenty-one questions on the foundations of theological knowledge, organized in three movements. (1) The first principle and the univocity of being (qq. 1–13). Question 1 identifies the first complex principle — 'of anything the affirmation or negation is true, and of nothing both together' — whose subject is being, and argues that it holds formally, univocally, and identically in God and creatures; preserving non-contradiction in God requires a distinction ex natura rei (the formal distinction) between essence and relation, compatible with divine simplicity, and leads into disputes about indivisions, signa originis, and whether the essence could be enjoyed without the persons. Questions 2–5 establish that being has one concept and one formal notion common to God and creatures, by Scotus' argument from the certain and doubtful concept, by sermocinal arguments (degrees of comparison, reduplication, distribution, contradiction, syllogism) and real ones (distinction by posterior modes, opposition, plurality, pure perfection), and show that this univocity is not repugnant to divine perfection. Questions 6–13 specify the mode of univocity: being is not said quidditatively of the simply simple, the primarily diverse, its attributes, or ultimate differences; it is said of the divine essence as a genus is of a difference, not as an essential part; its notion is prescinded from deity; no common quidditative concept can be abstracted from the simply simple; it is univocal to cognized and real being, absolute and respective, substance and accident, and act and objective potency (but not to beings of reason); it is not a genus, nor is God in a genus; it is not predicated by prior and posterior; and only second intentions, transcendental respects, aptitudes, and privations are more common than it. (2) The status of theology (q. 14): theology in itself is a science, but for the wayfarer strictly theological truths are believed, while the metaphysical truths about God can be known scientifically; theology as defense of the faith is the noblest part of metaphysics. (3) The theory of cognition bearing on knowledge of God (qq. 15–21): abstractive cognition terminates at the quiddity in itself through a representative, and the divine essence can be known abstractively without its existence, by an elevated or separated intellect though not naturally by us in this life; intuitive cognition is caused by and terminates at an existing object, so that God can supply its cause but not its terminus and there is no intuition of non-existents, while the particular senses are never deceived (illusions belong to the common sense and imagination); in this life we intuit only our own acts, inferring the soul, its powers, and its habits; whether intuitive vision of God can be granted to a wayfarer depends on whether beatitude lies in intellect or will; and theology is supernaturally revealed, since the intellect, though its adequate object is being, attains God only as being and not under the notion of deity.",
@@ -49,7 +52,7 @@
       "revealed theology"
     ],
     "_metadata": {
-      "level": "prologus",
+      "level": "prologue",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "FrMS88-d1e411",
@@ -98,7 +101,7 @@
       "immobility of place"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "FrMS88-e84800",
@@ -128,7 +131,7 @@
       "relations grounded in the creature"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "FrMS88-d1e68",
@@ -198,7 +201,7 @@
       "elicited and commanded act"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "FrMS88-f33409"
@@ -229,7 +232,7 @@
       "elicited and commanded act"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "FrMS88-d1e8112"
